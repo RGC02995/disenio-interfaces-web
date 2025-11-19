@@ -1,0 +1,9 @@
+.offer-products-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  text-align: center;
+  justify-content: center;
+  padding: 20px;
+  color: #ffffff;
+}

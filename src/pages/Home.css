@@ -1,0 +1,21 @@
+.title-shop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: auto;
+  font-size: 4em;
+  text-shadow: 1px 5px 15px rgba(0, 0, 0, 0.3);
+  color: white;
+  transition: 0.6s ease;
+  overflow-x: hidden;
+}
+
+.title-shop:hover {
+  /* Degradado en texto */
+  background: linear-gradient(90deg, #ff4d4d, #ff0000, #b30000);
+  -webkit-background-clip: text; /* para Chrome, Safari */
+  background-clip: text; /* soporte estándar */
+  color: transparent; /* necesario para mostrar el degradado */
+  text-shadow: none; /* eliminar sombra al hacer hover */
+  transform: scale(1.1); /* efecto de zoom */
+}

@@ -1,0 +1,27 @@
+.categories-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.category-card {
+  background-color: #f96262;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: calc(25% - 16px); /* Tres tarjetas por fila con espacio */
+  height: calc(80px + 4vw);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  font-size: calc(8px + 0.5vw);
+}
+.category-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
