@@ -25,3 +25,10 @@
   transform: translateY(-10px);
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
+
+.category-title {
+  font-size: calc(24px + 0.5vw);
+  font-weight: bold;
+  color: #ffffff;
+  font-weight: 100;
+}
