@@ -18,40 +18,49 @@
 .product-card-container {
   background-color: #2c3e50;
   border-radius: 10px;
+  border: 1px solid #ddd;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   padding: 15px;
-
   display: flex;
+  flex-wrap: wrap;
   flex-direction: row;
   align-items: center;
   gap: 12px;
+  justify-content: space-between;
+  max-width: 90vw;
 }
-.price-container-offer {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 2px;
-  text-align: center;
-  padding: 2px;
-  justify-content: center;
-}
+
 .product-card-offer {
-  border: 1px solid #e74c3c;
   display: flex;
   flex-direction: column;
-  width: 250px;
+  align-items: center;
+  gap: 10px;
+  border-radius: 8px;
+  padding: 10px;
+  width: 150px;
+  height: 280px;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+  transition: 0.3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
 }
 
-.product-name-offer {
-  font-size: 18px;
-  font-weight: bold;
-  margin-bottom: 10px;
-  color: #e74c3c;
+.products-cards-title {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  font-weight: 100;
+  font-size: 14px;
 }
 
-.product-price-offer {
-  font-size: 16px;
-  margin-bottom: 10px;
-  color: #ffffff;
-  padding: 4px;
+.img-poster {
+  width: 150px;
+  height: auto;
+  border-radius: 8px;
 }

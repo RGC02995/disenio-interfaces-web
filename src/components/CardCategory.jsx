@@ -1,11 +1,10 @@
 import React from "react";
 import "./CardCategory.css";
-
 const categories = {
-  Deportivas: [],
-  Casual: [],
-  Botas: [],
-  Sandalias: [],
+  Acción: [],
+  Aventuras: [],
+  Comedia: [],
+  Romance: [],
 };
 const CardCategory = () => {
   return (

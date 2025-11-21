@@ -1,0 +1,16 @@
+.title-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  padding: 16px;
+  background-color: #ffffff;
+  margin-bottom: 20vh;
+}
+
+.logo-style {
+  width: 45vh;
+  filter: brightness(1.4);
+  mix-blend-mode: multiply;
+}

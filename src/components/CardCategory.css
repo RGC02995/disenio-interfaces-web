@@ -1,4 +1,5 @@
 .categories-container {
+  font-family: "Science Gothic", sans-serif;
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
@@ -8,7 +9,7 @@
 }
 
 .category-card {
-  background-color: #f96262;
+  background-color: #ffd500;
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   overflow: hidden;
@@ -20,15 +21,20 @@
   justify-content: center;
   text-align: center;
   font-size: calc(8px + 0.5vw);
+  color: #000000;
+  transition: 0.5s ease;
+  &:hover {
+    color: #ffffff;
+  }
 }
 .category-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 8px 16px rgba(255, 255, 255, 0.5);
 }
 
 .category-title {
   font-size: calc(24px + 0.5vw);
   font-weight: bold;
-  color: #ffffff;
-  font-weight: 100;
+
+  font-weight: 500;
 }

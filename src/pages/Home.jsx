@@ -2,10 +2,11 @@ import React from "react";
 import "./Home.css";
 import CardCategory from "../components/CardCategory.jsx";
 import OfferProducts from "../components/OfferProducts.jsx";
+import Title from "../components/Layout/Title/Title.jsx";
 const Home = () => {
   return (
     <>
-      <h1 className="title-shop">ZapaShop</h1>
+      <Title />
       <CardCategory />
       <OfferProducts />
     </>
