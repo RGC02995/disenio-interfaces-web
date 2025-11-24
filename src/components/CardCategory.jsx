@@ -1,19 +1,23 @@
 import React from "react";
 import "./CardCategory.css";
+import { Link } from "react-router-dom";
 const categories = {
-  Acción: [],
+  Accion: [],
   Aventuras: [],
   Comedia: [],
   Romance: [],
 };
 const CardCategory = () => {
   return (
-    <div>
+    <div className="card-category-container">
+      <h2>Categorias</h2>
       <div className="categories-container">
         {Object.keys(categories).map((category) => (
-          <div key={category} className="category-card">
-            <h2 className="category-title">{category}</h2>
-          </div>
+          <Link to={`/${category.toLowerCase()}`} key={category}>
+            <div key={category} className="category-card">
+              <p className="category-title">{category}</p>
+            </div>
+          </Link>
         ))}
       </div>
     </div>

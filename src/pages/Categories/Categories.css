@@ -1,0 +1,31 @@
+.div-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  text-align: center;
+  justify-content: center;
+  padding: 0px;
+  color: #ffffff;
+  align-items: center;
+  flex-direction: column;
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    gap: 26px;
+    text-align: left;
+    &:hover {
+      color: #ffd500;
+      p {
+        text-decoration: underline;
+      }
+    }
+  }
+}

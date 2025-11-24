@@ -1,3 +1,14 @@
+.card-category-container {
+  text-align: center;
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  h2 {
+    margin-bottom: 10px;
+    font-size: clamp(1.2rem, 1rem + 12vw, 3em);
+  }
+}
 .categories-container {
   font-family: "Science Gothic", sans-serif;
   display: flex;
@@ -11,20 +22,27 @@
 .category-card {
   background-color: #ffd500;
   border-radius: 8px;
+  padding: 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   overflow: hidden;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
-  width: calc(25% - 16px); /* Tres tarjetas por fila con espacio */
-  height: calc(80px + 4vw);
+  width: calc(20px + 4vw); /* Tres tarjetas por fila con espacio */
+  height: calc(40px + 4vw);
   display: flex;
   flex-direction: column;
   justify-content: center;
   text-align: center;
-  font-size: calc(8px + 0.5vw);
+  min-width: 20vw;
+  margin: 8px auto;
+
   color: #000000;
   transition: 0.5s ease;
   &:hover {
     color: #ffffff;
+  }
+
+  @media screen and (max-width: 750px) {
+    width: calc(50% - 16px);
   }
 }
 .category-card:hover {
@@ -33,7 +51,7 @@
 }
 
 .category-title {
-  font-size: calc(24px + 0.5vw);
+  font-size: calc(18px + 0.2vw);
   font-weight: bold;
 
   font-weight: 500;
